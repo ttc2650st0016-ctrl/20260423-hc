@@ -1,0 +1,12 @@
+@charset "UTF-8";
+
+body {
+    background: rgb(96, 100, 243); 
+    color:rgb(253, 255, 130);
+}
+
+p {color:rgb(128, 228, 198);
+    font-size: 30px;
+text-align: center;
+border-bottom: 1px solidrgb(253, 255, 130)
+}
